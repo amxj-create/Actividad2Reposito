@@ -1,6 +1,36 @@
--ELABORADO POR JAVIER-
-PROYECTO DE ATRONOMIA(P1) - INICIO.
+/ Planeta - TempMedia - DistanciaSol - TiempoTraslacio
 
-SISTEMA SOLAR
-Estrellas - Planetas - Satélites
-SOL - TIERRA - MERCURIO - VENUS - MARTE.
+package astronomiaEnsayo;
+
+public class AstronomíaEV01 {
+	public static void main(String[] args) {
+
+	 double[][]  planetas = {
+             {167, 464, 15, -65, -110, -140, -195, -200}, // Temperatura Cº.
+             {57.9, 108.2, 149.6, 227.9, 778.5, 1432, 2871, 4495},  // Distancia Sol millKm.
+             {88, 225, 365.25, 687, 11.9, 29.4, 84, 164.8}   // Año (Traslación) en días.
+             }; 
+
+double tempMediaPlanetas = planetas[0][0]+planetas[0][1]+planetas[0][2]+planetas[0][3]
+                          +planetas[0][4]+planetas[0][5]+planetas[0][6]+planetas[0][7];
+
+double distaMediaPlanetas = planetas[1][0]+planetas[1][1]+planetas[1][2]+planetas[1][3]
+                          +planetas[1][4]+planetas[1][5]+planetas[1][6]+planetas[1][7];
+
+double trasMediaPlanetas = planetas[2][0]+planetas[2][1]+planetas[2][2]+planetas[2][3]
+                          +planetas[2][4]+planetas[2][5]+planetas[2][6]+planetas[2][7];
+
+
+tempMediaPlanetas =  tempMediaPlanetas / 8;
+distaMediaPlanetas = distaMediaPlanetas / 8;
+trasMediaPlanetas = trasMediaPlanetas / 8;
+
+System.out.println("TEMPERATURA CENTIGRADOS: " +planetas[0][0]+planetas[0][1]+planetas[0][2]+planetas[0][3]+planetas[0][4]+planetas[0][5]+planetas[0][6]+planetas[0][7]);
+System.out.println("TEMPERATURA MEDIA DE LOS PLANETAS: " + tempMediaPlanetas); 
+System.out.println("MILLKILOMETROS MEDIA DE LOS PLANETAS: "  + distaMediaPlanetas); 
+System.out.println("TRASLACION MEDIA DE LOS PLANETAS: "  + trasMediaPlanetas); 
+
+}
+}
+
+	
