@@ -1,0 +1,48 @@
+package astronomiaEnsayo;
+
+public class AstronomíaEV02 {
+	public static void main(String[] args) {
+
+		double[][] planetas = { { 167, 464, 15, -65, -110, -140, -195, -200 }, // Temperatura Cº.
+				{ 57.9, 108.2, 149.6, 227.9, 778.5, 1432, 2871, 4495 }, // Distancia Sol millKm.
+				{ 88, 225, 365.25, 687, 11.9, 29.4, 84, 164.8 } // Año (Traslación) en días.
+		};
+
+		int i = 0;
+		int j = 0;
+		double tempMediaPlaneta, distaMediaPlaneta, trasMediaPlaneta = planetas[i][j];
+		double sumaTempPlaneta = 0;
+		double sumaDistaPlaneta = 0;
+		double sumaTrasPlaneta = 0;
+
+		for (j = 0; j != 8; j++) {
+			sumaTempPlaneta = planetas[i][j] + sumaTempPlaneta;
+		}
+		{
+			tempMediaPlaneta = sumaTempPlaneta / 8;
+		}
+
+		i = 0 + 1;
+
+		for (j = 0; j != 8; j++) {
+			sumaDistaPlaneta = planetas[i][j] + sumaDistaPlaneta;
+		}
+		{
+			distaMediaPlaneta = sumaDistaPlaneta / 8;
+		}
+
+		i = 1 + 1;
+
+		for (j = 0; j != 8; j++) {
+			sumaTrasPlaneta = planetas[i][j] + sumaTrasPlaneta;
+		}
+		{
+			trasMediaPlaneta = sumaTrasPlaneta / 8;
+		}
+
+		System.out.println("TEMPERATURA MEDIA PLANETAS: " + tempMediaPlaneta);
+		System.out.println("DISTANCIA MEDIA PLANETAS: " + distaMediaPlaneta);
+		System.out.println("TRASLACION MEDIA PLANETAS: " + trasMediaPlaneta);
+
+	}
+}
