@@ -1,4 +1,5 @@
 
 PROYECTO DE ATRONOMIA(P1) - INICIO.
 
-SISTEMA SOLAR:
+SISTEMA SOLAR
+Estrellas - Planetas - Satélites:
