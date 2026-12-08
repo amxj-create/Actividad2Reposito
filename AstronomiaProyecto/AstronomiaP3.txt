@@ -1,2 +1,3 @@
 Archivo nuevo creado en el reposito de GitHub.
+Nombre del archivo modificado de AstronomioP3.txt a AstronomiaP3.txt
 Luego llevarlo a Git (Terminal).
